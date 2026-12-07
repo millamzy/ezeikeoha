@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="histGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B1D17" />
+      <stop offset="60%" stop-color="#17352C" />
+      <stop offset="100%" stop-color="#2D5A4C" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#histGrad)" rx="16" />
+  
+  <!-- Archival Parchment Scroll Motif -->
+  <rect x="100" y="70" width="600" height="420" rx="12" fill="#FAF5EB" stroke="#C6A15B" stroke-width="3" filter="drop-shadow(0 15px 25px rgba(0,0,0,0.4))" />
+  <rect x="120" y="90" width="560" height="380" rx="8" fill="none" stroke="#D8B66B" stroke-width="1.5" stroke-dasharray="4,4" />
+  
+  <!-- Crest in archival scroll header -->
+  <circle cx="400" cy="155" r="35" fill="#17352C" stroke="#C6A15B" stroke-width="2" />
+  <text x="400" y="163" font-family="'Playfair Display', Georgia, serif" font-size="20" font-weight="bold" fill="#D8B66B" text-anchor="middle">EN</text>
+
+  <!-- Symbolic Archival Lineage Tree -->
+  <line x1="400" y1="200" x2="400" y2="245" stroke="#17352C" stroke-width="2.5" />
+  <circle cx="400" cy="245" r="6" fill="#C6A15B" />
+
+  <line x1="260" y1="275" x2="540" y2="275" stroke="#17352C" stroke-width="2" />
+  <line x1="400" y1="245" x2="400" y2="275" stroke="#17352C" stroke-width="2" />
+
+  <!-- Four Branches on Archival Tree -->
+  <line x1="260" y1="275" x2="260" y2="330" stroke="#17352C" stroke-width="1.5" />
+  <rect x="210" y="330" width="100" height="40" rx="6" fill="#17352C" />
+  <text x="260" y="355" font-family="'Playfair Display', serif" font-size="12" fill="#D8B66B" font-weight="bold" text-anchor="middle">BRANCH A</text>
+
+  <line x1="350" y1="275" x2="350" y2="330" stroke="#17352C" stroke-width="1.5" />
+  <rect x="305" y="330" width="90" height="40" rx="6" fill="#17352C" />
+  <text x="350" y="355" font-family="'Playfair Display', serif" font-size="12" fill="#D8B66B" font-weight="bold" text-anchor="middle">BRANCH B</text>
+
+  <line x1="450" y1="275" x2="450" y2="330" stroke="#17352C" stroke-width="1.5" />
+  <rect x="405" y="330" width="90" height="40" rx="6" fill="#17352C" />
+  <text x="450" y="355" font-family="'Playfair Display', serif" font-size="12" fill="#D8B66B" font-weight="bold" text-anchor="middle">BRANCH C</text>
+
+  <line x1="540" y1="275" x2="540" y2="330" stroke="#17352C" stroke-width="1.5" />
+  <rect x="490" y="330" width="100" height="40" rx="6" fill="#17352C" />
+  <text x="540" y="355" font-family="'Playfair Display', serif" font-size="12" fill="#D8B66B" font-weight="bold" text-anchor="middle">BRANCH D</text>
+
+  <!-- Inscription -->
+  <text x="400" y="425" font-family="'Playfair Display', serif" font-size="15" fill="#17352C" font-weight="bold" text-anchor="middle">
+    CHRONICLES OF ANCESTRY, COURAGE &amp; PROSPERITY
+  </text>
+  <text x="400" y="445" font-family="sans-serif" font-size="11" fill="#6B7280" text-anchor="middle" letter-spacing="1">
+    PRESERVING OUR SACRED GENEALOGY FOR GENERATIONS TO COME
+  </text>
+</svg>

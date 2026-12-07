@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="g02" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E473B"/>
+      <stop offset="100%" stop-color="#102820"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#g02)"/>
+  <!-- Grand Banquet Table & Fellowship -->
+  <rect x="100" y="200" width="400" height="120" rx="10" fill="#143026" stroke="#C6A15B" stroke-width="2"/>
+  <ellipse cx="300" cy="200" rx="180" ry="25" fill="#C6A15B" opacity="0.85"/>
+  <circle cx="220" cy="170" r="14" fill="#D8B66B"/>
+  <circle cx="300" cy="165" r="16" fill="#D8B66B"/>
+  <circle cx="380" cy="170" r="14" fill="#D8B66B"/>
+  <text x="300" y="270" font-family="'Playfair Display', serif" font-size="15" fill="#FAF1D8" text-anchor="middle" font-weight="bold">ANNUAL HOMECOMING BANQUET</text>
+  <text x="300" y="380" font-family="'Playfair Display', serif" font-size="18" fill="#F8F5ED" text-anchor="middle" font-weight="bold">ALL-BRANCHES COMMUNION DINNER</text>
+</svg>

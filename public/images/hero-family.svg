@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="100%" height="100%">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#160B06" />
+      <stop offset="40%" stop-color="#24120A" />
+      <stop offset="75%" stop-color="#6E260E" />
+      <stop offset="100%" stop-color="#D86E26" stop-opacity="0.85" />
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="58%" r="40%">
+      <stop offset="0%" stop-color="#FAF1D8" stop-opacity="0.95" />
+      <stop offset="25%" stop-color="#F29D38" stop-opacity="0.75" />
+      <stop offset="65%" stop-color="#D86E26" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#24120A" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="heritageGeo" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M30 0 L60 30 L30 60 L0 30 Z" fill="none" stroke="#E88C35" stroke-width="1.2" opacity="0.18" />
+      <circle cx="30" cy="30" r="4" fill="#D86E26" opacity="0.15" />
+    </pattern>
+    <linearGradient id="groundGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2C150D" />
+      <stop offset="100%" stop-color="#140905" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sky & Ambiance -->
+  <rect width="1200" height="800" fill="url(#skyGrad)" />
+  <rect width="1200" height="800" fill="url(#heritageGeo)" />
+
+  <!-- Warm Golden Ancestral Dawn Glow -->
+  <circle cx="600" cy="460" r="360" fill="url(#sunGlow)" />
+
+  <!-- Distant Palm Canopy & African Landscape -->
+  <path d="M0 550 Q 250 490 500 530 T 1000 510 T 1200 540 L 1200 800 L 0 800 Z" fill="#20100A" opacity="0.85" />
+  
+  <!-- Ancestral Tree of Life & Canopy Silhouettes -->
+  <g fill="#160B06">
+    <!-- Center left majestic Baobab / Iroko tree -->
+    <path d="M160 560 Q 150 420 180 340 Q 190 280 230 260 Q 270 280 250 340 Q 230 420 220 560 Z" />
+    <path d="M200 320 Q 90 260 70 200 Q 140 180 180 260 Z" />
+    <path d="M220 310 Q 320 240 370 220 Q 340 300 240 310 Z" />
+    <!-- Distant foliage and silhouettes -->
+    <ellipse cx="180" cy="220" rx="140" ry="80" opacity="0.9" />
+    <ellipse cx="320" cy="240" rx="90" ry="60" opacity="0.85" />
+    <ellipse cx="1020" cy="280" rx="130" ry="70" opacity="0.75" />
+    <path d="M1020 560 Q 1010 440 1025 360 Q 1040 440 1050 560 Z" />
+  </g>
+
+  <!-- Rolling Gentle Lawn / Compound Grounds -->
+  <path d="M0 580 Q 300 540 600 560 T 1200 570 L 1200 800 L 0 800 Z" fill="url(#groundGrad)" />
+
+  <!-- Multi-Generational African Family Gathering Silhouette -->
+  <g fill="#100704">
+    <!-- Grand Patriarch (Elder in traditional chieftaincy cap & regalia) -->
+    <path d="M540 450 C540 435 550 425 565 425 C580 425 590 435 590 450 C590 465 580 475 565 475 C550 475 540 465 540 450 Z" />
+    <!-- Traditional Okpu Agu / Chieftaincy Cap -->
+    <path d="M548 430 L582 430 L578 418 L552 418 Z" fill="#D86E26" />
+    <path d="M530 480 Q 565 475 600 480 L 610 650 L 520 650 Z" />
+    <!-- Traditional staff of office (Ofo) -->
+    <line x1="615" y1="460" x2="620" y2="650" stroke="#F29D38" stroke-width="4" stroke-linecap="round" />
+    <circle cx="615" cy="456" r="6" fill="#FAF1D8" />
+
+    <!-- Grand Matriarch (Elder Queen mother in royal headwrap / Gele) -->
+    <path d="M625 455 C625 440 635 430 650 430 C665 430 675 440 675 455 C675 470 665 480 650 480 C635 480 625 470 625 455 Z" />
+    <!-- Elegant Royal Gele Headwrap in Amber -->
+    <path d="M620 445 Q 650 410 680 435 Q 675 400 645 408 Z" fill="#E88C35" />
+    <path d="M615 485 Q 650 480 685 485 L 695 650 L 605 650 Z" />
+
+    <!-- Father / Branch Leader -->
+    <circle cx="485" cy="465" r="22" />
+    <path d="M450 495 Q 485 490 520 495 L 525 650 L 445 650 Z" />
+
+    <!-- Mother / Branch Leader in Traditional Dress -->
+    <circle cx="725" cy="470" r="21" />
+    <path d="M705 455 Q 730 430 750 450 Z" fill="#D86E26" opacity="0.75" />
+    <path d="M690 500 Q 725 495 760 500 L 770 650 L 685 650 Z" />
+
+    <!-- Young Professional / Diaspora Kin -->
+    <circle cx="410" cy="490" r="20" />
+    <path d="M380 520 Q 410 515 440 520 L 445 650 L 375 650 Z" />
+
+    <!-- Young Mother with Toddler -->
+    <circle cx="795" cy="495" r="19" />
+    <path d="M765 525 Q 795 520 825 525 L 835 650 L 760 650 Z" />
+    <circle cx="830" cy="550" r="14" />
+    <path d="M815 570 Q 830 565 845 570 L 848 650 L 812 650 Z" />
+
+    <!-- Youth / Student Kin -->
+    <circle cx="345" cy="520" r="17" />
+    <path d="M320 545 Q 345 540 370 545 L 372 650 L 318 650 Z" />
+
+    <!-- Children holding hands in unity -->
+    <circle cx="510" cy="550" r="15" />
+    <path d="M490 575 L 530 575 L 528 650 L 492 650 Z" />
+    <circle cx="660" cy="555" r="15" />
+    <path d="M640 580 L 680 580 L 678 650 L 642 650 Z" />
+  </g>
+
+  <!-- Foreground Golden Accents & Royal Crest Watermark -->
+  <g transform="translate(600, 680) scale(0.65)" opacity="0.9">
+    <circle cx="0" cy="0" r="50" fill="#23120A" stroke="#E88C35" stroke-width="3" />
+    <text x="0" y="8" font-family="'Playfair Display', Georgia, serif" font-size="28" font-weight="bold" fill="#E88C35" text-anchor="middle">EN</text>
+  </g>
+
+  <!-- Bottom Vignette & Elegant Border -->
+  <rect x="0" y="740" width="1200" height="60" fill="url(#groundGrad)" opacity="0.95" />
+  <rect x="40" y="40" width="1120" height="720" rx="8" fill="none" stroke="#D86E26" stroke-width="1.5" opacity="0.4" stroke-dasharray="8,6" />
+  
+  <text x="600" y="770" font-family="'Playfair Display', Georgia, serif" font-size="16" letter-spacing="4" fill="#F29D38" text-anchor="middle" opacity="0.95">EZEIKEOHA NDEFO EXTENDED FAMILY REUNION</text>
+</svg>

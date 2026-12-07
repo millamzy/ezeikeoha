@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#122A22"/>
+      <stop offset="50%" stop-color="#17352C"/>
+      <stop offset="100%" stop-color="#0B1D17"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g4)"/>
+  <!-- Architectural Civic Foundation Motif -->
+  <rect x="220" y="160" width="360" height="200" rx="12" fill="#102820" stroke="#C6A15B" stroke-width="2"/>
+  <path d="M200 160 L400 90 L600 160 Z" fill="#1E473B" stroke="#D8B66B" stroke-width="2"/>
+  <!-- Foundation Stone Ribbon -->
+  <rect x="260" y="240" width="280" height="40" rx="6" fill="#C6A15B"/>
+  <text x="400" y="265" font-family="'Playfair Display', serif" font-size="14" font-weight="bold" fill="#102820" text-anchor="middle">CIVIC HOMELAND PROJECT</text>
+  <!-- Year Badge Overlay -->
+  <rect x="40" y="40" width="110" height="34" rx="6" fill="#C6A15B"/>
+  <text x="95" y="62" font-family="'Playfair Display', serif" font-size="14" font-weight="bold" fill="#102820" text-anchor="middle">DEC 2023</text>
+  <text x="400" y="420" font-family="'Playfair Display', serif" font-size="20" fill="#FAF5ED" text-anchor="middle" font-weight="bold">CIVIC SECRETARIAT GROUNDBREAKING</text>
+  <text x="400" y="445" font-family="sans-serif" font-size="12" fill="#D8B66B" text-anchor="middle" letter-spacing="1">EXPANDING ANCESTRAL INFRASTRUCTURE</text>
+</svg>

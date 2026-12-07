@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="aboutGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#381C10" />
+      <stop offset="50%" stop-color="#23120A" />
+      <stop offset="100%" stop-color="#160B06" />
+    </linearGradient>
+    <radialGradient id="glowGold" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#D86E26" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#23120A" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#aboutGrad)" rx="16" />
+  <circle cx="400" cy="240" r="260" fill="url(#glowGold)" />
+  
+  <!-- Subtle African Geometric Ring -->
+  <circle cx="400" cy="240" r="180" fill="none" stroke="#D86E26" stroke-width="2" stroke-dasharray="6,8" opacity="0.5" />
+  <circle cx="400" cy="240" r="140" fill="none" stroke="#E88C35" stroke-width="1.5" opacity="0.7" />
+
+  <!-- Traditional Ancestral Tree of Kinship & Togetherness -->
+  <g transform="translate(400, 260) scale(1.1)">
+    <!-- Tree Trunk & Roots -->
+    <path d="M-15 140 Q 0 80 0 20 Q 0 80 15 140 Z" fill="#D86E26" />
+    <path d="M-40 145 Q -10 120 0 90 Q 10 120 40 145" stroke="#D86E26" stroke-width="4" fill="none" stroke-linecap="round" />
+    
+    <!-- Canopy Branches spreading outward -->
+    <path d="M0 20 Q -60 -40 -100 -80 Q -40 -70 0 0" fill="#E88C35" opacity="0.8" />
+    <path d="M0 20 Q 60 -40 100 -80 Q 40 -70 0 0" fill="#E88C35" opacity="0.8" />
+    <path d="M0 0 Q -30 -80 0 -130 Q 30 -80 0 0" fill="#F29D38" opacity="0.9" />
+    
+    <!-- Interlocking Hands / Unity Knot -->
+    <circle cx="0" cy="20" r="32" fill="#23120A" stroke="#E88C35" stroke-width="3" />
+    <text x="0" y="27" font-family="'Playfair Display', Georgia, serif" font-size="22" font-weight="bold" fill="#E88C35" text-anchor="middle">EN</text>
+  </g>
+
+  <!-- Bottom Caption Banner -->
+  <rect x="50" y="480" width="700" height="70" rx="8" fill="#160B06" stroke="#D86E26" stroke-width="1.2" opacity="0.9" />
+  <text x="400" y="522" font-family="'Playfair Display', Georgia, serif" font-size="18" fill="#FAF5EE" text-anchor="middle" font-weight="bold">
+    FOUNDATIONS OF KINSHIP, RESPECT &amp; COMMUNITY
+  </text>
+</svg>

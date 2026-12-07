@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="g03" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17352C"/>
+      <stop offset="100%" stop-color="#2D5A4C"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#g03)"/>
+  <!-- Cultural Troupe & Rhythmic Drums Motif -->
+  <circle cx="300" cy="200" r="110" fill="#102820" stroke="#D8B66B" stroke-width="2"/>
+  <ellipse cx="240" cy="210" rx="35" ry="50" fill="#C6A15B"/>
+  <ellipse cx="360" cy="210" rx="35" ry="50" fill="#C6A15B"/>
+  <circle cx="300" cy="190" r="30" fill="#D8B66B"/>
+  <text x="300" y="196" font-family="'Playfair Display', serif" font-size="16" font-weight="bold" fill="#17352C" text-anchor="middle">IGBA</text>
+  <text x="300" y="380" font-family="'Playfair Display', serif" font-size="18" fill="#F8F5ED" text-anchor="middle" font-weight="bold">CULTURAL DANCE &amp; FOLK TROUPE</text>
+</svg>
