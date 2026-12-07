@@ -66,6 +66,89 @@ export interface FamilyValueItem {
   iconName: "Shield" | "Crown" | "HeartHandshake" | "Flame";
 }
 
+export const ANCESTRAL_FOUNDATION = [
+  { name: "Nnewi", role: "Origin" },
+  { name: "Otolo", role: "Eldest Son of Nnewi" },
+  { name: "Nnoffor", role: "Lineage Forebear" },
+  { name: "Nnelu", role: "Lineage Forebear" },
+  { name: "Ezeagha", role: "Lineage Forebear" },
+  { name: "Ezeamoka", role: "Father of Ezeikeoha" },
+  { name: "Ezeikeoha Ndefo", role: "Central Family Patriarch (c. 1847)" },
+] as const;
+
+export interface WifeLineageBranch {
+  id: string;
+  order: number;
+  wifeOrderLabel: string;
+  wifeName: string;
+  isNameUnknown: boolean;
+  branchLabel: string;
+  themeBg: string;
+  themeBorder: string;
+  themeAccent: string;
+  themeBadgeBg: string;
+  descendantsNote: string;
+}
+
+export const WIVES_LINEAGE: WifeLineageBranch[] = [
+  {
+    id: "wife-1",
+    order: 1,
+    wifeOrderLabel: "First Wife",
+    wifeName: "Name Unknown",
+    isNameUnknown: true,
+    branchLabel: "First Wife Lineage",
+    themeBg: "bg-[#17352C]",
+    themeBorder: "border-[#C6A15B]",
+    themeAccent: "text-[#C6A15B]",
+    themeBadgeBg: "bg-[#C6A15B]/20 text-[#F3D89A] border-[#C6A15B]/50",
+    descendantsNote:
+      "Children, spouses, grandchildren, and male/female lineages will be populated from the 'NDEFO FAMILY TREE brochure' PDF.",
+  },
+  {
+    id: "wife-2",
+    order: 2,
+    wifeOrderLabel: "Second Wife",
+    wifeName: "Afuzue",
+    isNameUnknown: false,
+    branchLabel: "Afuzue Lineage",
+    themeBg: "bg-[#5C230D]",
+    themeBorder: "border-[#E88C35]",
+    themeAccent: "text-[#E88C35]",
+    themeBadgeBg: "bg-[#E88C35]/20 text-[#FAD0A1] border-[#E88C35]/50",
+    descendantsNote:
+      "Children, spouses, grandchildren, and male/female lineages will be populated from the 'NDEFO FAMILY TREE brochure' PDF.",
+  },
+  {
+    id: "wife-3",
+    order: 3,
+    wifeOrderLabel: "Third Wife",
+    wifeName: "Anenechi",
+    isNameUnknown: false,
+    branchLabel: "Anenechi Lineage",
+    themeBg: "bg-[#1E3A5F]",
+    themeBorder: "border-[#D8B66B]",
+    themeAccent: "text-[#D8B66B]",
+    themeBadgeBg: "bg-[#D8B66B]/20 text-[#F6E4B6] border-[#D8B66B]/50",
+    descendantsNote:
+      "Children, spouses, grandchildren, and male/female lineages will be populated from the 'NDEFO FAMILY TREE brochure' PDF.",
+  },
+  {
+    id: "wife-4",
+    order: 4,
+    wifeOrderLabel: "Fourth Wife",
+    wifeName: "Elizabeth",
+    isNameUnknown: false,
+    branchLabel: "Elizabeth Lineage",
+    themeBg: "bg-[#3B1F2B]",
+    themeBorder: "border-[#D4A373]",
+    themeAccent: "text-[#E6C29F]",
+    themeBadgeBg: "bg-[#D4A373]/20 text-[#F5DFC6] border-[#D4A373]/50",
+    descendantsNote:
+      "Children, spouses, grandchildren, and male/female lineages will be populated from the 'NDEFO FAMILY TREE brochure' PDF.",
+  },
+];
+
 export const FAMILY_TREE_ROOT: FamilyTreeRoot = {
   name: "Ezeikeoha Ndefo",
   fatherName: "Ezeikeoha Ndefo (Born c. 1847)",

@@ -68,3 +68,22 @@
 .border-gold-subtle:hover {
   border-color: rgba(216, 110, 38, 0.75);
 }
+
+@media print {
+  header,
+  footer,
+  nav {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+  .print\:hidden {
+    display: none !important;
+  }
+  section,
+  article {
+    break-inside: avoid;
+  }
+}
