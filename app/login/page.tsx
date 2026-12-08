@@ -20,6 +20,7 @@ export default function LoginPage() {
   const [email, setEmail] = React.useState("");
   const [password, setPassword] = React.useState("");
   const [role, setRole] = React.useState("SUPER_ADMIN");
+  const [branchId, setBranchId] = React.useState("wife-2");
   const [isLoading, setIsLoading] = React.useState(false);
   const [notice, setNotice] = React.useState<string | null>(null);
 
@@ -33,11 +34,15 @@ export default function LoginPage() {
         router.push("/admin");
         return;
       }
+      if (role === "BRANCH_ADMIN") {
+        router.push(`/branch-admin?branch=${branchId}`);
+        return;
+      }
       setIsLoading(false);
       setNotice(
-        `Phase 2 Preparation Notice: Role-Based Access Control (RBAC) is configured for ${role}. Currently, the Super Admin Executive Console is available for live preview.`
+        `Phase 2 Preparation Notice: Role-Based Access Control (RBAC) is configured for ${role}. Currently, Super Admin (/admin) and Branch Admin (/branch-admin) consoles are available for live preview.`
       );
-    }, 500);
+    }, 450);
   };
 
   return (
@@ -114,6 +119,28 @@ export default function LoginPage() {
               </select>
             </div>
 
+            {role === "BRANCH_ADMIN" && (
+              <div>
+                <label
+                  htmlFor="branchSelect"
+                  className="block text-xs font-semibold uppercase tracking-wider text-forest mb-1.5"
+                >
+                  Assigned Wife / Branch Lineage
+                </label>
+                <select
+                  id="branchSelect"
+                  value={branchId}
+                  onChange={(e) => setBranchId(e.target.value)}
+                  className="w-full h-11 px-3.5 rounded-lg bg-sand-light border border-sand-border text-sm text-forest font-medium focus:outline-none focus:border-gold focus:ring-2 focus:ring-gold/30"
+                >
+                  <option value="wife-1">1st Wife (Name Unknown) — Branch A</option>
+                  <option value="wife-2">2nd Wife — Afuzue (Branch B)</option>
+                  <option value="wife-3">3rd Wife — Anenechi (Branch C)</option>
+                  <option value="wife-4">4th Wife — Elizabeth (Branch D)</option>
+                </select>
+              </div>
+            )}
+
             {/* Email */}
             <div>
               <label
@@ -171,15 +198,24 @@ export default function LoginPage() {
             </Button>
           </form>
 
-          {/* Security Protocol Note & Direct Demo Link */}
-          <div className="pt-4 border-t border-sand-border text-center space-y-3">
-            <Link
-              href="/admin"
-              className="inline-flex items-center justify-center w-full py-2.5 px-4 rounded-lg bg-sand border border-gold/40 text-xs font-bold text-forest hover:bg-gold hover:text-forest-dark transition-colors"
-            >
-              <span>Preview Super Admin Dashboard</span>
-              <ArrowRight className="w-3.5 h-3.5 ml-1.5" />
-            </Link>
+          {/* Security Protocol Note & Direct Demo Links */}
+          <div className="pt-4 border-t border-sand-border text-center space-y-2.5">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <Link
+                href="/admin"
+                className="inline-flex items-center justify-center py-2.5 px-3 rounded-lg bg-sand border border-gold/40 text-xs font-bold text-forest hover:bg-gold hover:text-forest-dark transition-colors"
+              >
+                <span>Super Admin Demo</span>
+                <ArrowRight className="w-3.5 h-3.5 ml-1" />
+              </Link>
+              <Link
+                href={`/branch-admin?branch=${branchId}`}
+                className="inline-flex items-center justify-center py-2.5 px-3 rounded-lg bg-sand border border-gold/40 text-xs font-bold text-forest hover:bg-gold hover:text-forest-dark transition-colors"
+              >
+                <span>Branch Admin Demo</span>
+                <ArrowRight className="w-3.5 h-3.5 ml-1" />
+              </Link>
+            </div>
             <div className="flex items-center justify-center space-x-1.5 text-xs text-forest-dark font-medium">
               <ShieldCheck className="w-4 h-4 text-gold-dark" />
               <span>Encrypted Administrative Gateway</span>
