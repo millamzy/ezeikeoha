@@ -618,6 +618,65 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
 ];
 
+export interface ExcoMemberItem {
+  id: string;
+  office: string;
+  name: string;
+  isVerified: boolean;
+  responsibilities: string;
+}
+
+export const EXCOS_DIRECTORY: ExcoMemberItem[] = [
+  {
+    id: "exco-chairman",
+    office: "Chairman",
+    name: "Mr Azuka Ndefo",
+    isVerified: true,
+    responsibilities:
+      "Presides over Executive Council sessions, represents the Ezeikeoha Ndefo Family in external and royal assemblies, and leads strategic family governance.",
+  },
+  {
+    id: "exco-obi",
+    office: "Obi-na-Obi",
+    name: "Chief Ifeanyi Ndefo",
+    isVerified: true,
+    responsibilities:
+      "Custodian of ancestral homestead traditions, traditional rites, and elder consensus across the Ezeikeoha Ndefo lineage in Otolo, Nnewi.",
+  },
+  {
+    id: "exco-secretary",
+    office: "General Secretary",
+    name: "Office Placeholder (Pending Secretariat Verification)",
+    isVerified: false,
+    responsibilities:
+      "Maintains official assembly minutes, member registries, incoming inquiries, and formal family communiqués.",
+  },
+  {
+    id: "exco-treasurer",
+    office: "Treasurer",
+    name: "Office Placeholder (Pending Secretariat Verification)",
+    isVerified: false,
+    responsibilities:
+      "Oversees custodianship of family development funds, educational grants, and welfare disbursements under Executive Council audit.",
+  },
+  {
+    id: "exco-fin-sec",
+    office: "Financial Secretary",
+    name: "Office Placeholder (Pending Secretariat Verification)",
+    isVerified: false,
+    responsibilities:
+      "Tracks branch dues, contribution drives, and annual assessment records across all constituent family branches.",
+  },
+  {
+    id: "exco-welfare",
+    office: "Welfare & Public Relations Officer",
+    name: "Office Placeholder (Pending Secretariat Verification)",
+    isVerified: false,
+    responsibilities:
+      "Coordinates family welfare outreach, medical outreach logistics, celebrations, and bereavement support.",
+  },
+];
+
 export const CONTACT_INFO = {
   organization: "Ezeikeoha Ndefo Family Central Secretariat",
   location: "Ancestral Homeland, Ezeikeoha Civic Secretariat, Anambra State, Nigeria",

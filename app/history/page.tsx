@@ -139,20 +139,22 @@ export default function HistoryPage() {
           {/* Right Sticky Column: Visual Scroll, Signatories & Actions */}
           <div className="lg:col-span-5 space-y-8 lg:sticky lg:top-24">
             <div className="relative rounded-2xl overflow-hidden border-2 border-gold/40 shadow-heritage-lg bg-forest-dark">
-              <div className="relative aspect-[4/3] w-full">
+              <div className="relative aspect-square w-full bg-white">
                 <Image
-                  src="/images/heritage-archive.svg"
-                  alt="Archival Genealogy Scroll of Ezeikeoha Ndefo"
+                  src="/images/ezeikeoha-ndefo.jpg"
+                  alt="Portrait of Ezeikeoha Ndefo"
                   fill
-                  className="object-cover"
+                  sizes="(max-width: 1024px) 100vw, 40vw"
+                  className="object-cover object-top"
+                  priority
                 />
               </div>
               <div className="p-6 bg-forest text-sand-light border-t border-forest-light/40">
                 <p className="font-serif text-lg font-bold text-gold">
-                  Otolo Nnewi Oral Archive
+                  Ezeikeoha Ndefo
                 </p>
                 <p className="text-xs text-sand/80 mt-1 leading-relaxed">
-                  Preserving the courage, magnanimity, and legacy of Ezeikeoha Ndefo across all four kindred branches.
+                  Patriarch of the Ezeikeoha Ndefo Family (Otolo Nnewi) — preserving his courage, magnanimity, and legacy across all four kindred branches.
                 </p>
               </div>
             </div>

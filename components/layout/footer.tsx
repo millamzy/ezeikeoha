@@ -16,6 +16,7 @@ const QUICK_LINKS = [
   { name: "Home", href: "/" },
   { name: "About Us", href: "/about" },
   { name: "Family Tree & Branches", href: "/family-branches" },
+  { name: "Executive Council (Excos)", href: "/excos" },
   { name: "Family Events", href: "/events" },
   { name: "Family Gallery", href: "/gallery" },
   { name: "Family History", href: "/history" },

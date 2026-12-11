@@ -11,6 +11,7 @@ const NAV_LINKS = [
   { name: "Home", href: "/" },
   { name: "About Us", href: "/about" },
   { name: "Family Tree", href: "/family-branches" },
+  { name: "Excos", href: "/excos" },
   { name: "Family Events", href: "/events" },
   { name: "Gallery", href: "/gallery" },
   { name: "Family History", href: "/history" },
@@ -49,14 +50,14 @@ export function Navbar() {
       )}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between">
+        <div className="flex items-center justify-between gap-2">
           {/* Family Brand Logo */}
           <Link
             href="/"
-            className="group flex items-center space-x-3.5 focus:outline-none"
+            className="group flex items-center space-x-3 flex-shrink-0 focus:outline-none"
             aria-label="Ezeikeoha Ndefo Family Home"
           >
-            <div className="relative w-11 h-11 rounded-full overflow-hidden border-2 border-gold/80 bg-black shadow-sm transition-transform duration-300 group-hover:scale-105">
+            <div className="relative w-10 h-10 xl:w-11 xl:h-11 rounded-full overflow-hidden border-2 border-gold/80 bg-black shadow-sm flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
               <Image
                 src="/images/family-logo.jpg"
                 alt="Ezeikeoha Ndefo Family Crest"
@@ -66,11 +67,11 @@ export function Navbar() {
                 priority
               />
             </div>
-            <div className="flex flex-col">
-              <span className="font-serif text-lg sm:text-xl font-bold tracking-tight text-white group-hover:text-gold-soft transition-colors">
+            <div className="flex flex-col whitespace-nowrap">
+              <span className="font-serif text-base xl:text-lg font-bold tracking-tight text-white group-hover:text-gold-soft transition-colors whitespace-nowrap">
                 Ezeikeoha Ndefo
               </span>
-              <span className="text-[10px] sm:text-xs font-semibold tracking-widest uppercase text-gold">
+              <span className="text-[9px] xl:text-[10px] font-semibold tracking-widest uppercase text-gold whitespace-nowrap">
                 Family Management System
               </span>
             </div>
@@ -79,7 +80,7 @@ export function Navbar() {
           {/* Desktop Navigation */}
           <nav
             aria-label="Main Navigation"
-            className="hidden lg:flex items-center space-x-1 xl:space-x-2"
+            className="hidden lg:flex flex-nowrap items-center space-x-0.5 xl:space-x-1"
           >
             {NAV_LINKS.map((link) => {
               const isActive = pathname === link.href;
@@ -88,7 +89,7 @@ export function Navbar() {
                   key={link.name}
                   href={link.href}
                   className={cn(
-                    "px-3.5 py-2 text-sm font-medium rounded-md transition-colors relative",
+                    "px-2 xl:px-3 py-2 text-xs xl:text-sm font-medium rounded-md transition-colors relative whitespace-nowrap",
                     isActive
                       ? "text-gold font-semibold"
                       : "text-sand/90 hover:text-white hover:bg-white/5"
@@ -96,7 +97,7 @@ export function Navbar() {
                 >
                   {link.name}
                   {isActive && (
-                    <span className="absolute bottom-0 left-3.5 right-3.5 h-[2px] bg-gold rounded-full" />
+                    <span className="absolute bottom-0 left-2 xl:left-3 right-2 xl:right-3 h-[2px] bg-gold rounded-full" />
                   )}
                 </Link>
               );
@@ -104,13 +105,13 @@ export function Navbar() {
           </nav>
 
           {/* Admin Login Button (Desktop) */}
-          <div className="hidden lg:flex items-center space-x-4">
+          <div className="hidden lg:flex items-center flex-shrink-0">
             <Link
               href="/login"
-              className="inline-flex items-center space-x-2 px-4 py-2 rounded-md bg-forest border border-gold/40 text-gold-soft hover:bg-gold hover:text-forest-dark hover:border-gold transition-all duration-200 text-sm font-medium shadow-sm"
+              className="inline-flex items-center space-x-1.5 px-3 xl:px-4 py-2 rounded-md bg-forest border border-gold/40 text-gold-soft hover:bg-gold hover:text-forest-dark hover:border-gold transition-all duration-200 text-xs xl:text-sm font-medium shadow-sm whitespace-nowrap"
               aria-label="Administrator Login"
             >
-              <Lock className="w-4 h-4" />
+              <Lock className="w-3.5 h-3.5 flex-shrink-0" />
               <span>Administrator Login</span>
             </Link>
           </div>
